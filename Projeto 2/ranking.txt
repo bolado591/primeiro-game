@@ -1,0 +1,4 @@
+& C:/Users/User/AppData/Local/Programs/Python/Python313/python.exe "c:/Users/User/Desktop/Projeto 2/projeto2.py",1000
+& C:/Users/User/AppData/Local/Programs/Python/Python313/python.exe "c:/Users/User/Desktop/Projeto 2/projeto2.py",887
+maria,87
+joao,18
